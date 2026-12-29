@@ -3,21 +3,21 @@ module zen-demo-go
 go 1.26.11
 
 require (
-	github.com/AikidoSec/firewall-go v1.2.17-beta.1
-	github.com/AikidoSec/firewall-go/instrumentation/sources/gin-gonic/gin v1.2.17-beta.1
+	github.com/AikidoSec/firewall-go v1.2.17-beta.2
+	github.com/AikidoSec/firewall-go/instrumentation/sources/gin-gonic/gin v1.2.17-beta.2
 	github.com/anthropics/anthropic-sdk-go v1.84.0
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-gonic/gin v1.13.0
 	github.com/golang-migrate/migrate/v4 v4.19.0
 	github.com/lib/pq v1.10.9
 	github.com/openai/openai-go/v3 v3.98.0
 )
 
 require (
-	github.com/AikidoSec/firewall-go/cmd/zen-go v1.2.17-beta.1 // indirect
+	github.com/AikidoSec/firewall-go/cmd/zen-go v1.2.17-beta.2 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/bahlo/generic-list-go v0.2.0 // indirect
 	github.com/buger/jsonparser v1.1.2 // indirect
-	github.com/bytedance/gopkg v0.1.4 // indirect
+	github.com/bytedance/gopkg v0.2.0 // indirect
 	github.com/bytedance/sonic v1.16.0 // indirect
 	github.com/bytedance/sonic/loader v0.5.3 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
@@ -77,8 +77,8 @@ require (
 	github.com/tklauser/numcpus v0.12.0 // indirect
 	github.com/twitchyliquid64/golang-asm v0.15.1 // indirect
 	github.com/ugorji/go/codec v1.3.2 // indirect
-	github.com/urfave/cli/v3 v3.16.1 // indirect
-	github.com/xo/terminfo v1.3.1 // indirect
+	github.com/urfave/cli/v3 v3.17.0 // indirect
+	github.com/xo/terminfo v1.5.0 // indirect
 	github.com/yusufpapurcu/wmi v1.2.4 // indirect
 	go.mongodb.org/mongo-driver/v2 v2.11.0 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
